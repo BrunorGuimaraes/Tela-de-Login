@@ -1,0 +1,52 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  font-family: Arial, sans-serif;
+}
+/*135deg é de 135°, tenho que usar para definir a angulação que querio usar o linear-gradient*/
+.boxPrincipal {
+  background: rgba(0, 0, 0, 0.7);
+  padding: 40px 30px;
+  border-radius: 12px;
+  width: 300px;
+  color: white;
+}
+/*Esse RGBA é o tanto de rgb padrao que tem na determinada cor que eu quero e o A é para transparencia. os niveis do rgb vao atée 255 mas os do A vai ser entre 0 e 1*/
+
+.caixaLogin {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.caixaLogin label {
+  font-size: 14px;
+  margin-bottom: 4px;
+  font-weight: bold;
+}
+
+.caixaLogin input {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  width: 100%;
+  outline: none;
+  background: #f0f0f0;
+}
+
+.btnEntrar {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  background-color: #4CAF50;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+
